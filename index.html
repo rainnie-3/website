@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Nigga's Restaurant</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f8f8f8;
+        }
+
+        header {
+            background-color: #8B0000;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: #333;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav a {
+            color: white;
+            padding: 14px 20px;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            background-color: #555;
+        }
+
+        section {
+            padding: 30px;
+        }
+
+        h2 {
+            border-bottom: 2px solid #8B0000;
+            padding-bottom: 5px;
+        }
+
+        .menu-item {
+            display: flex;
+            gap: 16px;
+            align-items: center;
+            margin: 10px 0;
+            padding: 10px;
+            background-color: white;
+            border-radius: 5px;
+        }
+
+        .menu-item img {
+            width: 140px;
+            height: 100px;
+            object-fit: cover;
+            border-radius: 6px;
+            flex-shrink: 0;
+            background: #eee;
+        }
+
+        .menu-item .info {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+        }
+
+        .menu-item .name {
+            font-weight: 600;
+        }
+
+        .menu-item .price {
+            color: #555;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #333;
+            color: white;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Nigga's Restaurant</h1>
+    <p>Delicious Food, Made with Love ❤️</p>
+</header>
+
+<nav>
+    <a href="#appetizers">Appetizers</a>
+    <a href="#main">Main Dishes</a>
+    <a href="#desserts">Desserts</a>
+    <a href="#drinks">Drinks</a>
+</nav>
+
+<section id="appetizers">
+    <h2>Appetizers</h2>
+    <div class="menu-item">
+        <img src="https://getrecipe.org/wp-content/uploads/2025/01/Garlic-Bread-768x432.png" alt="Garlic Bread" loading="lazy">
+        <div class="info">
+            <span class="name">Garlic Bread</span>
+            <span class="price">₱120</span>
+        </div>
+    </div>
+    <div class="menu-item">
+        <img src="https://www.thespruceeats.com/thmb/y6gT4wgjN5E4l-LNRGM8mrrpHPs=/4602x3068/filters:fill(auto,1)/traditional-chicken-wings-912937-hero-01-6c1a003373a54538a732abc0005145d8.jpg" alt="Chicken Wings" loading="lazy">
+        <div class="info">
+            <span class="name">Chicken Wings</span>
+            <span class="price">₱180</span>
+        </div>
+    </div>
+</section>
+
+<section id="main">
+    <h2>Main Dishes</h2>
+    <div class="menu-item">
+        <img src="https://thestayathomechef.com/wp-content/uploads/2013/06/Thick-Grilled-Pork-Chops-2.jpg" alt="Grilled Pork Chop" loading="lazy">
+        <div class="info">
+            <span class="name">Grilled Pork Chop</span>
+            <span class="price">₱250</span>
+        </div>
+    </div>
+    <div class="menu-item">
+        <img src="https://www.allrecipes.com/thmb/btUERcJpWP1SuxDjzIKqsfw31wk=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/212911-filipino-beef-steak-ddmfs-3X4-0284-ac57852ee0d54c8e875846c096effb3c.jpg" alt="Beef Steak" loading="lazy">
+        <div class="info">
+            <span class="name">Beef Steak</span>
+            <span class="price">₱320</span>
+        </div>
+    </div>
+    <div class="menu-item">
+        <img src="https://img.taste.com.au/4xJp_Noa/taste/2016/11/marinara-sauce-28898-1.jpeg" alt="Seafood Pasta" loading="lazy">
+        <div class="info">
+            <span class="name">Seafood Pasta</span>
+            <span class="price">₱280</span>
+        </div>
+    </div>
+</section>
+
+<section id="desserts">
+    <h2>Desserts</h2>
+    <div class="menu-item">
+        <img src="https://img.freepik.com/premium-photo/closeup-moist-chocolate-layer-cake_198067-550.jpg" alt="Chocolate Cake" loading="lazy">
+        <div class="info">
+            <span class="name">Chocolate Cake</span>
+            <span class="price">₱150</span>
+        </div>
+    </div>
+    <div class="menu-item">
+        <img src="https://www.thetakeout.com/img/gallery/canned-cinnamon-roll-ice-cream-cone-swap/l-intro-1772213007.jpg" alt="Ice Cream" loading="lazy">
+        <div class="info">
+            <span class="name">Ice Cream</span>
+            <span class="price">₱90</span>
+        </div>
+    </div>
+</section>
+
+<section id="drinks">
+    <h2>Drinks</h2>
+    <div class="menu-item">
+        <img src="https://www.foodandwine.com/thmb/fZqumznyG_Vj-LpYYIy16MZE1QA=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/Long-Island-Iced-Tea-Cocktail-FT-RECIPE1222-6454b2a875f7461190cbae8d93f9dca1.jpg" alt="Iced Tea" loading="lazy">
+        <div class="info">
+            <span class="name">Iced Tea</span>
+            <span class="price">₱70</span>
+        </div>
+    </div>
+    <div class="menu-item">
+        <img src="https://cdn.britannica.com/33/206333-050-598A0208/sodas-plastic-cups-ice-straws.jpg" alt="Soft Drinks" loading="lazy">
+        <div class="info">
+            <span class="name">Soft Drinks</span>
+            <span class="price">₱60</span>
+        </div>
+    </div>
+    <div class="menu-item">
+        <img src="https://dosouthmag.com/wp-content/uploads/2023/05/lemon.jpg" alt="Fresh Lemonade" loading="lazy">
+        <div class="info">
+            <span class="name">Fresh Lemonade</span>
+            <span class="price">₱85</span>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Nigga's Restaurant | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
